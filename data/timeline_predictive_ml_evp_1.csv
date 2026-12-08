@@ -1,0 +1,121 @@
+time_sec,tod_regime,active_vehicles,completed_trips,city_avg_wait_sec,city_avg_halted_pcu,ambulance_avg_wait_sec,green_wave_switches
+5,Morning Office Rush (8-11 AM),5,0,0.0,0.0,0.0,0
+10,Morning Office Rush (8-11 AM),11,0,0.0,0.0,0.0,0
+15,Morning Office Rush (8-11 AM),18,0,0.0,0.0,0.0,0
+20,Morning Office Rush (8-11 AM),24,0,0.0,0.0,0.0,0
+25,Morning Office Rush (8-11 AM),31,0,0.0,0.0,0.0,0
+30,Morning Office Rush (8-11 AM),38,0,0.0,0.0,0.0,0
+35,Morning Office Rush (8-11 AM),44,0,0.0,0.02,0.0,0
+40,Morning Office Rush (8-11 AM),50,0,0.0,0.02,0.0,1
+45,Morning Office Rush (8-11 AM),57,0,0.01,0.03,0.0,1
+50,Morning Office Rush (8-11 AM),65,0,0.04,0.03,0.0,1
+55,Morning Office Rush (8-11 AM),71,0,0.08,0.09,0.0,1
+60,Morning Office Rush (8-11 AM),78,0,0.01,0.06,0.0,1
+65,Morning Office Rush (8-11 AM),84,0,0.07,0.23,0.0,1
+70,Morning Office Rush (8-11 AM),91,0,0.16,0.28,0.0,1
+75,Morning Office Rush (8-11 AM),97,0,0.21,0.31,0.0,1
+80,Morning Office Rush (8-11 AM),103,0,0.14,0.3,0.0,1
+85,Morning Office Rush (8-11 AM),109,0,0.1,0.24,0.0,1
+90,Morning Office Rush (8-11 AM),114,2,0.09,0.13,0.0,1
+95,Morning Office Rush (8-11 AM),121,2,0.03,0.08,0.0,1
+100,Morning Office Rush (8-11 AM),127,2,0.04,0.21,0.0,2
+105,Morning Office Rush (8-11 AM),134,2,0.07,0.2,0.0,2
+110,Morning Office Rush (8-11 AM),140,3,0.06,0.24,0.0,2
+115,Morning Office Rush (8-11 AM),146,4,0.11,0.22,0.0,2
+120,Morning Office Rush (8-11 AM),152,4,0.12,0.2,0.0,3
+125,Morning Office Rush (8-11 AM),158,5,0.14,0.36,0.0,3
+130,Morning Office Rush (8-11 AM),165,5,0.14,0.31,0.0,4
+135,Morning Office Rush (8-11 AM),171,6,0.24,0.34,0.0,4
+140,Morning Office Rush (8-11 AM),177,6,0.35,0.33,0.0,4
+145,Morning Office Rush (8-11 AM),183,6,0.21,0.33,0.0,4
+150,Morning Office Rush (8-11 AM),189,9,0.13,0.4,0.0,4
+155,Morning Office Rush (8-11 AM),194,9,0.2,0.48,0.0,4
+160,Morning Office Rush (8-11 AM),200,10,0.15,0.33,0.0,4
+165,Morning Office Rush (8-11 AM),203,15,0.07,0.21,0.0,6
+170,Morning Office Rush (8-11 AM),206,19,0.15,0.44,0.0,6
+175,Morning Office Rush (8-11 AM),211,20,0.38,0.58,0.0,6
+180,Morning Office Rush (8-11 AM),214,24,0.46,0.65,0.0,6
+185,Morning Office Rush (8-11 AM),217,28,0.24,0.62,0.0,6
+190,Morning Office Rush (8-11 AM),216,35,0.19,0.4,0.0,6
+195,Morning Office Rush (8-11 AM),222,36,0.29,0.49,0.0,6
+200,Morning Office Rush (8-11 AM),227,38,0.16,0.57,0.0,7
+205,Morning Office Rush (8-11 AM),232,38,0.24,0.62,0.0,7
+210,Morning Office Rush (8-11 AM),229,49,0.32,0.76,0.0,8
+215,Morning Office Rush (8-11 AM),234,51,0.39,0.77,0.0,8
+220,Morning Office Rush (8-11 AM),237,54,0.46,0.69,0.0,10
+225,Morning Office Rush (8-11 AM),234,64,0.18,0.55,0.0,10
+230,Morning Office Rush (8-11 AM),238,66,0.37,0.64,0.0,12
+235,Morning Office Rush (8-11 AM),240,71,0.24,0.28,0.0,14
+240,Morning Office Rush (8-11 AM),238,78,0.44,0.48,0.0,16
+245,Morning Office Rush (8-11 AM),238,86,0.26,0.73,0.0,16
+250,Morning Office Rush (8-11 AM),239,92,0.44,0.59,0.0,17
+255,Morning Office Rush (8-11 AM),242,97,0.36,0.55,0.0,18
+260,Morning Office Rush (8-11 AM),241,104,0.26,0.84,0.0,18
+265,Morning Office Rush (8-11 AM),242,110,0.3,0.84,0.0,18
+270,Morning Office Rush (8-11 AM),237,122,0.25,0.72,0.0,19
+275,Morning Office Rush (8-11 AM),236,129,0.17,0.66,0.0,19
+280,Morning Office Rush (8-11 AM),238,134,0.2,0.71,0.0,19
+285,Morning Office Rush (8-11 AM),242,136,0.44,0.8,0.0,19
+290,Morning Office Rush (8-11 AM),244,142,0.38,0.93,0.0,19
+295,Morning Office Rush (8-11 AM),245,147,0.45,0.78,0.0,19
+300,Midday Balanced Lull (11 AM-4 PM),247,152,0.49,0.87,0.0,20
+305,Midday Balanced Lull (11 AM-4 PM),250,153,0.35,0.92,0.0,22
+310,Midday Balanced Lull (11 AM-4 PM),250,156,0.5,1.06,0.0,22
+315,Midday Balanced Lull (11 AM-4 PM),246,162,0.44,1.34,0.0,22
+320,Midday Balanced Lull (11 AM-4 PM),243,169,0.37,1.2,0.0,23
+325,Midday Balanced Lull (11 AM-4 PM),238,176,0.17,0.85,0.0,23
+330,Midday Balanced Lull (11 AM-4 PM),236,181,0.23,0.69,0.0,23
+335,Midday Balanced Lull (11 AM-4 PM),234,186,0.37,0.65,0.0,23
+340,Midday Balanced Lull (11 AM-4 PM),229,193,0.38,0.6,0.0,25
+345,Midday Balanced Lull (11 AM-4 PM),222,203,0.29,0.53,0.0,25
+350,Midday Balanced Lull (11 AM-4 PM),220,208,0.08,0.43,0.0,25
+355,Midday Balanced Lull (11 AM-4 PM),213,217,0.13,0.55,0.0,25
+360,Midday Balanced Lull (11 AM-4 PM),213,221,0.04,0.31,0.0,25
+365,Midday Balanced Lull (11 AM-4 PM),210,227,0.12,0.33,0.0,25
+370,Midday Balanced Lull (11 AM-4 PM),204,235,0.36,0.65,0.0,26
+375,Midday Balanced Lull (11 AM-4 PM),200,242,0.15,0.52,0.0,26
+380,Midday Balanced Lull (11 AM-4 PM),198,247,0.22,0.34,0.0,26
+385,Midday Balanced Lull (11 AM-4 PM),191,257,0.36,0.49,0.0,26
+390,Midday Balanced Lull (11 AM-4 PM),180,271,0.45,0.63,0.0,26
+395,Midday Balanced Lull (11 AM-4 PM),179,275,0.15,0.71,0.0,27
+400,Midday Balanced Lull (11 AM-4 PM),177,280,0.14,0.51,0.0,27
+405,Midday Balanced Lull (11 AM-4 PM),171,288,0.39,0.6,0.0,27
+410,Midday Balanced Lull (11 AM-4 PM),168,294,0.49,0.58,0.0,27
+415,Midday Balanced Lull (11 AM-4 PM),167,298,0.23,0.47,0.0,27
+420,Midday Balanced Lull (11 AM-4 PM),164,304,0.18,0.26,0.0,27
+425,Midday Balanced Lull (11 AM-4 PM),157,314,0.1,0.28,0.0,27
+430,Midday Balanced Lull (11 AM-4 PM),151,322,0.11,0.26,0.0,28
+435,Midday Balanced Lull (11 AM-4 PM),152,324,0.14,0.21,0.0,28
+440,Midday Balanced Lull (11 AM-4 PM),151,328,0.24,0.4,0.0,28
+445,Midday Balanced Lull (11 AM-4 PM),147,335,0.33,0.47,0.0,28
+450,Midday Balanced Lull (11 AM-4 PM),140,345,0.24,0.73,0.0,28
+455,Midday Balanced Lull (11 AM-4 PM),133,353,0.31,0.58,0.0,28
+460,Midday Balanced Lull (11 AM-4 PM),130,360,0.22,0.44,0.0,28
+465,Midday Balanced Lull (11 AM-4 PM),129,364,0.21,0.15,0.0,28
+470,Midday Balanced Lull (11 AM-4 PM),125,370,0.13,0.24,0.0,28
+475,Midday Balanced Lull (11 AM-4 PM),122,376,0.37,0.26,0.0,28
+480,Midday Balanced Lull (11 AM-4 PM),117,384,0.52,0.26,0.0,28
+485,Midday Balanced Lull (11 AM-4 PM),118,386,0.35,0.23,0.0,28
+490,Midday Balanced Lull (11 AM-4 PM),110,396,0.17,0.24,0.0,29
+495,Midday Balanced Lull (11 AM-4 PM),104,405,0.06,0.1,0.0,29
+500,Midday Balanced Lull (11 AM-4 PM),101,411,0.02,0.12,0.0,29
+505,Midday Balanced Lull (11 AM-4 PM),99,416,0.09,0.12,0.0,30
+510,Midday Balanced Lull (11 AM-4 PM),97,421,0.14,0.14,0.0,30
+515,Midday Balanced Lull (11 AM-4 PM),90,430,0.19,0.13,0.0,30
+520,Midday Balanced Lull (11 AM-4 PM),88,435,0.19,0.15,0.0,30
+525,Midday Balanced Lull (11 AM-4 PM),84,440,0.11,0.17,0.0,30
+530,Midday Balanced Lull (11 AM-4 PM),86,442,0.18,0.21,0.0,30
+535,Midday Balanced Lull (11 AM-4 PM),84,447,0.31,0.29,0.0,30
+540,Midday Balanced Lull (11 AM-4 PM),82,452,0.51,0.29,0.0,30
+545,Midday Balanced Lull (11 AM-4 PM),81,456,0.15,0.15,0.0,30
+550,Midday Balanced Lull (11 AM-4 PM),82,458,0.13,0.15,0.0,31
+555,Midday Balanced Lull (11 AM-4 PM),83,460,0.07,0.07,0.0,31
+560,Midday Balanced Lull (11 AM-4 PM),82,463,0.07,0.09,0.0,31
+565,Midday Balanced Lull (11 AM-4 PM),84,464,0.17,0.17,0.0,31
+570,Midday Balanced Lull (11 AM-4 PM),83,469,0.17,0.19,0.0,31
+575,Midday Balanced Lull (11 AM-4 PM),81,473,0.24,0.1,0.0,31
+580,Midday Balanced Lull (11 AM-4 PM),81,476,0.28,0.27,0.0,31
+585,Midday Balanced Lull (11 AM-4 PM),77,482,0.19,0.2,0.0,31
+590,Midday Balanced Lull (11 AM-4 PM),76,487,0.03,0.03,0.0,31
+595,Midday Balanced Lull (11 AM-4 PM),71,494,0.14,0.14,0.0,31
+600,Evening Return Rush (4-8 PM),71,497,0.06,0.15,0.0,31
