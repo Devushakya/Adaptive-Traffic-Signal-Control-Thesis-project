@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="random_indian_city.net.xml"/>
+        <route-files value="bengaluru_commute.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="1200"/>
+    </time>
+    <processing>
+        <lateral-resolution value="0.7"/>
+        <ignore-route-errors value="true"/>
+        <time-to-teleport value="180"/>
+    </processing>
+</configuration>
