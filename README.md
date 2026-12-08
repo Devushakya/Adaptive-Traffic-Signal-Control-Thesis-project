@@ -28,12 +28,11 @@ Indian urban intersections carry heterogeneous traffic with weak lane discipline
 - [Simulation and benchmark results](#simulation-and-benchmark-results)
 - [Emergency vehicle preemption](#emergency-vehicle-preemption)
 - [Reproduction guide](#reproduction-guide)
-- [Limitations and future work](#limitations-and-future-work)
 - [References](#references)
 
 ## System architecture
 
-![Proposed perception-to-control architecture](assets/architecture.png)
+
 
 The proposed pipeline converts camera observations into vehicle categories and PCU loads, combines local, upstream and historical information, predicts future demand, and selects admissible signal phases. In the evaluated controller, SUMO/TraCI supplies the vehicle-level measurements in place of live camera observations.
 
@@ -62,7 +61,7 @@ flowchart TD
 
 The YOLO detector was fine-tuned using UVH-26, an Indian traffic dataset containing **26,646 CCTV frames**, approximately **1.8 million annotations**, and **14 vehicle classes**. Generic COCO labels do not separately represent several common Indian vehicle categories.
 
-![Before and after YOLO fine-tuning](assets/yolo-comparison.png)
+
 
 *Same frame before (left) and after (right) fine-tuning. The fine-tuned detector better distinguishes auto-rickshaws, vans and hatchbacks in this example.*
 
@@ -80,11 +79,11 @@ The YOLO detector was fine-tuned using UVH-26, an Indian traffic dataset contain
 
 ### Precision–recall curves
 
-![Precision recall before and after fine-tuning](assets/precision-recall.png)
+
 
 ### F1–confidence curves
 
-![F1 confidence before and after fine-tuning](assets/f1-confidence.png)
+
 
 ## PCU weighting
 
@@ -105,7 +104,7 @@ Ten motorcycles correspond to 5 PCU, whereas ten buses correspond to 30 PCU. Veh
 
 ## Spatio-temporal forecasting
 
-![Random Forest feature architecture](assets/forecasting.png)
+
 
 A 100-tree Random Forest Regressor predicts intersection-level PCU load 30 seconds ahead. Observations are sampled every five seconds and paired with the actual load 30 seconds later.
 
@@ -153,7 +152,7 @@ Normal phase scoring and forecasting occur every 5 seconds. Safe clearance inter
 
 ## Simulation and benchmark results
 
-![Synthetic SUMO network](assets/sumo-network.png)
+
 
 The synthetic network contains **43 signalized intersections**, connects residential and commercial areas, and uses 0.7 m sub-lane lateral resolution. A 1,200-second simulation represents a compressed 16-hour active day.
 
@@ -183,30 +182,30 @@ The cumulative waiting metric is an aggregate simulation measure, not individual
 
 ### City-wide waiting time
 
-![Mean waiting time comparison](assets/waiting-comparison.png)
+
 
 ### Halted queue density
 
-![Queue density comparison](assets/queue-comparison.png)
+
 
 ### Time-dependent controller performance
 
 <details>
 <summary>Algorithm A — Fixed-time controller</summary>
 
-![Fixed-time performance](assets/fixed-time.png)
+
 
 </details>
 <details>
 <summary>Algorithm B — Isolated reactive controller</summary>
 
-![Reactive controller performance](assets/reactive.png)
+
 
 </details>
 <details open>
 <summary>Algorithm C — Predictive controller</summary>
 
-![Predictive controller performance](assets/predictive.png)
+
 
 </details>
 
@@ -226,9 +225,9 @@ The emergency module scans incoming roads every two seconds and temporarily over
 
 EVP activated 80 times. Mean civilian waiting increased by 0.24 s and throughput decreased by four trips. The fixed-time ambulance mean waiting reference was 4.43 s.
 
-![Ambulance waiting with and without EVP](assets/ambulance-wait.png)
 
-![Civilian waiting comparison](assets/civilian-wait.png)
+
+
 
 ## Technology stack
 
@@ -254,16 +253,6 @@ The following describes the experimental workflow rather than verified executabl
 
 The report does not specify the precise detector version, training hyperparameters, or repository entry points. These should be documented from the actual implementation before claiming full reproducibility.
 
-## Limitations and future work
-
-- [ ] Integrate YOLO with live CCTV, vehicle tracking, speed estimation and camera-derived PCU measurements.
-- [ ] Evaluate actual road networks imported from OpenStreetMap and calibrate real traffic demand.
-- [ ] Test independent simulation runs, random seeds, traffic intensities, layouts and sensor noise.
-- [ ] Conduct ablation studies for forecasting, upstream information, hysteresis and anti-starvation.
-- [ ] Validate safe signal transitions, fail-safe behavior and coordination with traffic authorities.
-- [ ] Extend the monitoring dashboard for congestion and emergency response analysis.
-
-The reported evaluation uses one demand scenario and an 80:20 sample split. Correlated traffic observations may limit generalization estimates.
 
 ## References
 
@@ -280,8 +269,4 @@ Selected research foundations (as cited in the thesis):
 9. Vlasceanu et al. (2026). [Inclusive and Adaptive Traffic Management](https://doi.org/10.3390/automation7010024).
 10. Hu et al. (2026). [MPNNLight](https://doi.org/10.3390/electronics15081655).
 
-## Acknowledgements
 
-This research was carried out under the guidance of Prof. Sachin Tripathi at IIT (ISM) Dhanbad. Acknowledgements are extended to the UVH-26 researchers and the SUMO, TraCI and open-source ML communities.
-
-All experimental figures and reported metrics in this README are taken from the November 2026 thesis report. The Mermaid diagram summarizes its proposed architecture and evaluated simulation workflow.
